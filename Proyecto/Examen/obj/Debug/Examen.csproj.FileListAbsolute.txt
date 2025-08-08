@@ -1,0 +1,41 @@
+c:\users\pc\documents\visual studio 2012\Projects\Examen\Examen\bin\Debug\Examen.exe.config
+c:\users\pc\documents\visual studio 2012\Projects\Examen\Examen\bin\Debug\Examen.exe
+c:\users\pc\documents\visual studio 2012\Projects\Examen\Examen\bin\Debug\Examen.pdb
+c:\users\pc\documents\visual studio 2012\Projects\Examen\Examen\obj\Debug\Examen.csprojResolveAssemblyReference.cache
+c:\users\pc\documents\visual studio 2012\Projects\Examen\Examen\obj\Debug\Examen.FormPrincipal.resources
+c:\users\pc\documents\visual studio 2012\Projects\Examen\Examen\obj\Debug\Examen.Properties.Resources.resources
+c:\users\pc\documents\visual studio 2012\Projects\Examen\Examen\obj\Debug\Examen.csproj.GenerateResource.Cache
+c:\users\pc\documents\visual studio 2012\Projects\Examen\Examen\obj\Debug\Examen.exe
+c:\users\pc\documents\visual studio 2012\Projects\Examen\Examen\obj\Debug\Examen.pdb
+C:\Users\PC\Documents\Visual Studio 2012\Projects\Examen\Examen\obj\Debug\Examen.FormInicio.resources
+C:\Users\PC\Documents\Visual Studio 2012\Projects\Examen\Examen\obj\Debug\Examen.FormPublicacion.resources
+I:\Examen\Examen\bin\Debug\Examen.exe.config
+I:\Examen\Examen\obj\Debug\Examen.exe
+I:\Examen\Examen\obj\Debug\Examen.pdb
+I:\Examen\Examen\bin\Debug\Examen.exe
+I:\Examen\Examen\bin\Debug\Examen.pdb
+I:\Examen\Examen\obj\Debug\Examen.csprojResolveAssemblyReference.cache
+I:\Examen\Examen\obj\Debug\Examen.FormInicio.resources
+I:\Examen\Examen\obj\Debug\Examen.FormPrincipal.resources
+I:\Examen\Examen\obj\Debug\Examen.FormPublicacion.resources
+I:\Examen\Examen\obj\Debug\Examen.Properties.Resources.resources
+I:\Examen\Examen\obj\Debug\Examen.csproj.GenerateResource.Cache
+D:\Examen\Examen\bin\Debug\Examen.exe.config
+D:\Examen\Examen\obj\Debug\Examen.exe
+D:\Examen\Examen\obj\Debug\Examen.pdb
+D:\Programacion\Segundo Parcial\Examen\Examen\bin\Debug\Examen.exe.config
+D:\Programacion\Segundo Parcial\Examen\Examen\obj\Debug\Examen.exe
+D:\Programacion\Segundo Parcial\Examen\Examen\obj\Debug\Examen.pdb
+C:\Users\jesus\OneDrive\Documentos\USB\USB2\Semestre 3\Programacion\Segundo Parcial\Examen\Examen\bin\Debug\Examen.exe.config
+C:\Users\jesus\OneDrive\Documentos\USB\USB2\Semestre 3\Programacion\Segundo Parcial\Examen\Examen\bin\Debug\Examen.exe
+C:\Users\jesus\OneDrive\Documentos\USB\USB2\Semestre 3\Programacion\Segundo Parcial\Examen\Examen\bin\Debug\Examen.pdb
+C:\Users\jesus\OneDrive\Documentos\USB\USB2\Semestre 3\Programacion\Segundo Parcial\Examen\Examen\obj\Debug\Examen.csproj.AssemblyReference.cache
+C:\Users\jesus\OneDrive\Documentos\USB\USB2\Semestre 3\Programacion\Segundo Parcial\Examen\Examen\obj\Debug\Examen.exe.config
+C:\Users\jesus\OneDrive\Documentos\USB\USB2\Semestre 3\Programacion\Segundo Parcial\Examen\Examen\obj\Debug\Examen.FormInicio.resources
+C:\Users\jesus\OneDrive\Documentos\USB\USB2\Semestre 3\Programacion\Segundo Parcial\Examen\Examen\obj\Debug\Examen.FormPrincipal.resources
+C:\Users\jesus\OneDrive\Documentos\USB\USB2\Semestre 3\Programacion\Segundo Parcial\Examen\Examen\obj\Debug\Examen.FormPublicacion.resources
+C:\Users\jesus\OneDrive\Documentos\USB\USB2\Semestre 3\Programacion\Segundo Parcial\Examen\Examen\obj\Debug\Examen.Properties.Resources.resources
+C:\Users\jesus\OneDrive\Documentos\USB\USB2\Semestre 3\Programacion\Segundo Parcial\Examen\Examen\obj\Debug\Examen.csproj.GenerateResource.cache
+C:\Users\jesus\OneDrive\Documentos\USB\USB2\Semestre 3\Programacion\Segundo Parcial\Examen\Examen\obj\Debug\Examen.csproj.CoreCompileInputs.cache
+C:\Users\jesus\OneDrive\Documentos\USB\USB2\Semestre 3\Programacion\Segundo Parcial\Examen\Examen\obj\Debug\Examen.exe
+C:\Users\jesus\OneDrive\Documentos\USB\USB2\Semestre 3\Programacion\Segundo Parcial\Examen\Examen\obj\Debug\Examen.pdb
